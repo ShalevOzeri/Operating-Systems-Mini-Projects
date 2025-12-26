@@ -1,0 +1,51 @@
+1
+mkdir dir1
+
+
+
+
+2
+cd dir1
+touch myfile1.txt
+touch myfile2.txt
+gedit myfile1.txt
+gedit myfile2.txt
+mkdir intro
+
+
+3
+cd ..
+cp -r dir1 dir2
+
+
+4
+cd dir2
+
+
+
+
+5
+mv myfile1.txt intro/myfile1.txt 
+
+
+
+6
+cd ..    
+mv dir2/myfile2.txt  dir2/hello.txt
+
+can also
+
+mv myfile2.txt hello.txt
+
+
+7
+rm -r intro
+
+8 
+touch myfile1.txt
+gedit myfile1.txt
+echo "Hello world" >> myfile1.txt
+
+
+
+ 

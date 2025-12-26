@@ -1,0 +1,27 @@
+prog1: list.o main.o
+	gcc $? -o $@
+    
+
+list.o: list.c list.h
+	gcc -g -c $*.c 
+    
+main.o: main.c list.h
+	gcc -g -c $*.c
+	
+
+
+clean:
+	rm -f *.o prog1
+
+
+
+
+
+
+
+
+
+
+
+
+
